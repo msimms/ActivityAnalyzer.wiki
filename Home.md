@@ -26,8 +26,12 @@ Select a single file of a supported file type and click the **Analyze File(s)** 
 # Exporting Data
 Data can be exported in either GPX or TCX format. A FIT file exporter has not been developed (yet).
 
+The **Export** button will be displayed near the top of the screen after file analysis is complete.
+
 # Splitting a File
 An example of when you would want to split a file would be if a single file contains multiple activities, for example, recording an entire triathlon as a single run. You may also want to split a file if it starts or ends with a large amount of junk, such as when you forget to stop a device after crossing the finish line, etc.
+
+A split option will be displayed along with the **Export** button after file analysis is complete. When choosing to split the file for export, two links will be generated and appended to the page. You must click these links to download the files, due to browser security limitations.
 
 # Privacy
 The page is a combination of HTML, Javascript, CSS, and WebAssembly compiled from Rust. It runs entirely in the local web browser and does not transmit anything about the file(s) being analyzed.
