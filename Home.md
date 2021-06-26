@@ -3,8 +3,10 @@ This project implements a single web page that parses and analyzes activity file
 # Where To Find Compatible Files
 
 ## GPX
+GPX (GPX eXchange) is an XML-based file format for describing tracks (i.e. GPS points recorded during an activity) and routes (location information that is not specific to an activity).
 
 ## TCX
+TCX (Garmin Training XML) is an XML-based file format. It is slightly more complicated than the GPX format with support for multiple activities. It also has native support for heart rate, cycling power, and cadence information.
 
 ## FIT
 FIT (Flexible and Interoperable Data Transfer) is a binary file format and is commonly used to record data on fitness tracking devices, such as smart watches and bike computers.
@@ -20,11 +22,12 @@ Select a single file of a supported file type and click the **Analyze File(s)** 
 
 # Comparing Files
 
+
 # Exporting Data
 Data can be exported in either GPX or TCX format. A FIT file exporter has not been developed (yet).
 
 # Splitting a File
-
+An example of when you would want to split a file would be if a single file contains multiple activities, for example, recording an entire triathlon as a single run. You may also want to split a file if it starts or ends with a large amount of junk, such as when you forget to stop a device after crossing the finish line, etc.
 
 # Privacy
 The page is a combination of HTML, Javascript, CSS, and WebAssembly compiled from Rust. It runs entirely in the local web browser and does not transmit anything about the file(s) being analyzed.
