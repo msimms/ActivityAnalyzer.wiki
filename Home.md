@@ -33,5 +33,8 @@ An example of when you would want to split a file would be if a single file cont
 
 A split option will be displayed along with the **Export** button after file analysis is complete. When choosing to split the file for export, two links will be generated and appended to the page. You must click these links to download the files, due to browser security limitations.
 
+# Merging Files
+If you analyze multiple files, a **Merge** button will replace the usual **Export** button. Pressing the **Merge** button will export a file that contains the concatenation of each file. Data with the same timestamp will be averaged together (i.e., two different heart rate measurements taken at the same time, from different devices, will be averaged together in the merged file).
+
 # Privacy
 The page is a combination of HTML, Javascript, CSS, and WebAssembly compiled from Rust. It runs entirely in the local web browser and does not transmit anything about the file(s) being analyzed.
