@@ -21,7 +21,7 @@ Select a single file of a supported file type and click the **Analyze File(s)** 
 # Using From a Mobile Browser
 
 # Comparing Files
-
+To compare files, just select multiple files and click the **Analyze File(s)** button. A summary of each file will be displayed followed by graphs comparing power, heart rate, etc. Finally a map will show each track.
 
 # Exporting Data
 Data can be exported in either GPX or TCX format. A FIT file exporter has not been developed (yet).
