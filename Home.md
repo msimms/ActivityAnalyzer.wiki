@@ -22,6 +22,10 @@ Select a single file of a supported file type and click the **Analyze File(s)** 
 
 # Using From a Mobile Browser
 
+<p align="center">
+<img src="https://github.com/msimms/ActivityAnalyzer/blob/main/docs/images/mobile.jpeg?raw=true" alt="Mobile" width=256/>
+</p>
+
 # Comparing Files
 To compare files, just select multiple files and click the **Analyze File(s)** button. A summary of each file will be displayed followed by graphs comparing power, heart rate, etc. Finally a map will show each track.
 
