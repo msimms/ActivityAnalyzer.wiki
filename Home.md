@@ -21,6 +21,7 @@ FIT files have the potential to contain much more information that either GPX or
 Select a single file of a supported file type and click the **Analyze File(s)** button.
 
 # Using From a Mobile Browser
+On a mobile platform, such as iOS, choose the **Browse** option and select one or more files. On iOS, you will be able to select files from the iCloud Drive.
 
 <p align="center">
 <img src="https://github.com/msimms/ActivityAnalyzer/blob/main/docs/images/mobile.jpeg?raw=true" alt="Mobile" width=256/>
