@@ -3,10 +3,10 @@ This project implements a single web page that parses and analyzes activity file
 # Where To Find Compatible Files
 
 ## GPX
-GPX (GPX eXchange) is an XML-based file format for describing tracks (i.e. GPS points recorded during an activity) and routes (location information that is not specific to an activity).
+[GPX](https://en.wikipedia.org/wiki/GPS_eXchange_Format) (GPX eXchange) is an XML-based file format for describing tracks (i.e. GPS points recorded during an activity) and routes (location information that is not specific to an activity).
 
 ## TCX
-TCX (Garmin Training XML) is an XML-based file format. It is slightly more complicated than the GPX format with support for multiple activities. It also has native support for heart rate, cycling power, and cadence information.
+[TCX](https://en.wikipedia.org/wiki/Training_Center_XML) (Garmin Training XML) is an XML-based file format. It is slightly more complicated than the GPX format with support for multiple activities. It also has native support for heart rate, cycling power, and cadence information.
 
 ## FIT
 FIT (Flexible and Interoperable Data Transfer) is a binary file format and is commonly used to record data on fitness tracking devices, such as smart watches and bike computers.
